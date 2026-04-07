@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: claudemon
+
+server:
+  port: 8080
+
+grpc:
+  server:
+    port: 4317
+
+logging:
+  level:
+    com.example.otlp: DEBUG
+    net.devh.boot.grpc: INFO
+  pattern:
+    console: "%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"
